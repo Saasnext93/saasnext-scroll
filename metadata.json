@@ -1,0 +1,5 @@
+{
+  "name": "ScrollQuest: The Creative Odyssey",
+  "description": "An experimental side-scrolling landing page where vertical scroll translates into a 2D game-like journey through creative landscapes using GSAP and parallax effects.",
+  "requestFramePermissions": []
+}
